@@ -1,6 +1,6 @@
 module github.com/thomastay/expression_language
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/alecthomas/participle/v2 v2.0.0-beta.5.0.20221205101428-1f05da7649a8
@@ -12,5 +12,5 @@ require (
 	github.com/mattn/go-colorable v0.1.13 // indirect
 	github.com/mattn/go-isatty v0.0.17 // indirect
 	golang.org/x/sys v0.3.0 // indirect
-	golang.org/x/text v0.5.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
